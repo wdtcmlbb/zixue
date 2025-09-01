@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true, 
+    "baseUrl": "./",
+	"paths":{
+		"@": ["src"],
+		"@/*": ["src/*"],
+	},
+    // "module": "ESNext",     
+    "noEmit": true,
+    "skipLibCheck": true,
+    "lib": ["es2015","es2023","DOM","es2024","es2022"]
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.js", "src/**/*.jsx","src/**/*.vue"]
+}
